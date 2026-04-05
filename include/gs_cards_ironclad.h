@@ -1,0 +1,55 @@
+// ============================================================
+// IRONCLAD CARDS (IDs 0-44)
+// ============================================================
+// Starter
+{ 0, "Strike",      1, card_type::ATTACK, card_rarity::BASIC,    card_class::IRONCLAD, 6, 0, "Deal 6 damage."},
+{ 1, "Defend",      1, card_type::SKILL,  card_rarity::BASIC,    card_class::IRONCLAD, 5, 0, "Gain 5 Block."},
+// Common Attacks
+{ 2, "Bash",        2, card_type::ATTACK, card_rarity::COMMON,   card_class::IRONCLAD, 8, 2, "Deal 8 dmg. Apply 2 Vuln."},
+{ 3, "Cleave",      1, card_type::ATTACK, card_rarity::COMMON,   card_class::IRONCLAD, 8, 0, "Deal 8 dmg to ALL."},
+{ 4, "Iron Wave",   1, card_type::ATTACK, card_rarity::COMMON,   card_class::IRONCLAD, 5, 5, "Gain 5 Block. Deal 5 dmg."},
+{ 5, "Pommel Strike",1,card_type::ATTACK, card_rarity::COMMON,   card_class::IRONCLAD, 9, 1, "Deal 9 dmg. Draw 1."},
+{ 6, "Twin Strike", 1, card_type::ATTACK, card_rarity::COMMON,   card_class::IRONCLAD, 5, 2, "Deal 5 dmg twice."},
+{ 7, "Anger",       0, card_type::ATTACK, card_rarity::COMMON,   card_class::IRONCLAD, 6, 0, "Deal 6 dmg. Copy to discard."},
+{ 8, "Body Slam",   1, card_type::ATTACK, card_rarity::COMMON,   card_class::IRONCLAD, 0, 0, "Deal dmg = your Block."},
+{ 9, "Clash",       0, card_type::ATTACK, card_rarity::COMMON,   card_class::IRONCLAD,14, 0, "Only Attacks in hand. 14 dmg."},
+{10, "Sword Boomerang",1,card_type::ATTACK,card_rarity::COMMON,  card_class::IRONCLAD, 3, 3, "Deal 3 dmg 3 random times."},
+{11, "Headbutt",    1, card_type::ATTACK, card_rarity::COMMON,   card_class::IRONCLAD, 9, 0, "Deal 9 dmg."},
+{12, "Wild Strike", 1, card_type::ATTACK, card_rarity::COMMON,   card_class::IRONCLAD,12, 0, "Deal 12 dmg. Shuffle Wound."},
+{13, "Thunderclap", 1, card_type::ATTACK, card_rarity::COMMON,   card_class::IRONCLAD, 4, 1, "Deal 4 to ALL. Vuln 1 ALL."},
+// Common Skills
+{14, "Armaments",   1, card_type::SKILL,  card_rarity::COMMON,   card_class::IRONCLAD, 5, 0, "Gain 5 Block."},
+{15, "Shrug It Off",1, card_type::SKILL,  card_rarity::COMMON,   card_class::IRONCLAD, 8, 1, "Gain 8 Block. Draw 1."},
+{16, "True Grit",   1, card_type::SKILL,  card_rarity::COMMON,   card_class::IRONCLAD, 7, 0, "Gain 7 Block. Exhaust 1."},
+{17, "Flex",        0, card_type::SKILL,  card_rarity::COMMON,   card_class::IRONCLAD, 2, 0, "Gain 2 Str this turn."},
+{18, "Warcry",      0, card_type::SKILL,  card_rarity::COMMON,   card_class::IRONCLAD, 1, 0, "Draw 1. Exhaust."},
+{19, "Havoc",       1, card_type::SKILL,  card_rarity::COMMON,   card_class::IRONCLAD, 0, 0, "Play top of draw pile."},
+// Uncommon Attacks
+{20, "Carnage",     2, card_type::ATTACK, card_rarity::UNCOMMON, card_class::IRONCLAD,20, 0, "Deal 20 damage."},
+{21, "Uppercut",    2, card_type::ATTACK, card_rarity::UNCOMMON, card_class::IRONCLAD,13, 1, "Deal 13 dmg. 1 Weak+Vuln."},
+{22, "Hemo Strike", 2, card_type::ATTACK, card_rarity::UNCOMMON, card_class::IRONCLAD,15, 3, "Lose 3 HP. Deal 15 dmg."},
+{23, "Whirlwind",  -1, card_type::ATTACK, card_rarity::UNCOMMON, card_class::IRONCLAD, 5, 0, "Deal 5 dmg to ALL X times."},
+{24, "Rampage",     1, card_type::ATTACK, card_rarity::UNCOMMON, card_class::IRONCLAD, 8, 5, "Deal 8 dmg. +5 each play."},
+{25, "Clothesline", 2, card_type::ATTACK, card_rarity::UNCOMMON, card_class::IRONCLAD,12, 2, "Deal 12 dmg. Apply 2 Weak."},
+// Uncommon Skills
+{26, "Battle Trance",0,card_type::SKILL,  card_rarity::UNCOMMON, card_class::IRONCLAD, 3, 0, "Draw 3 cards."},
+{27, "Flame Barrier",2,card_type::SKILL,  card_rarity::UNCOMMON, card_class::IRONCLAD,12, 4, "12 Block. 4 dmg when hit."},
+{28, "Ghostly Armor",1,card_type::SKILL,  card_rarity::UNCOMMON, card_class::IRONCLAD,10, 0, "Gain 10 Block."},
+{29, "Bloodletting",0, card_type::SKILL,  card_rarity::UNCOMMON, card_class::IRONCLAD, 3, 2, "Lose 3 HP. Gain 2 NRG."},
+{30, "Entrench",    2, card_type::SKILL,  card_rarity::UNCOMMON, card_class::IRONCLAD, 0, 0, "Double your Block."},
+{31, "Disarm",      1, card_type::SKILL,  card_rarity::UNCOMMON, card_class::IRONCLAD, 2, 0, "Enemy -2 Str. Exhaust."},
+{32, "Power Through",1,card_type::SKILL,  card_rarity::UNCOMMON, card_class::IRONCLAD,15, 0, "Add 2 Wounds. Gain 15 Blk."},
+{33, "Second Wind", 1, card_type::SKILL,  card_rarity::UNCOMMON, card_class::IRONCLAD, 5, 0, "Exhaust non-ATK. 5 Blk each."},
+{34, "Spot Weakness",1,card_type::SKILL,  card_rarity::UNCOMMON, card_class::IRONCLAD, 3, 0, "If enemy attacks: +3 Str."},
+// Uncommon Powers
+{35, "Inflame",     1, card_type::POWER,  card_rarity::UNCOMMON, card_class::IRONCLAD, 2, 0, "Gain 2 Strength."},
+{36, "Metallicize", 1, card_type::POWER,  card_rarity::UNCOMMON, card_class::IRONCLAD, 3, 0, "End of turn: gain 3 Block."},
+{37, "Combust",     1, card_type::POWER,  card_rarity::UNCOMMON, card_class::IRONCLAD, 1, 5, "End turn: lose 1 HP, 5 ALL."},
+{38, "Rupture",     1, card_type::POWER,  card_rarity::UNCOMMON, card_class::IRONCLAD, 1, 0, "On HP loss: +1 Strength."},
+// Rare
+{39, "Bludgeon",    3, card_type::ATTACK, card_rarity::RARE,     card_class::IRONCLAD,32, 0, "Deal 32 damage."},
+{40, "Feed",        1, card_type::ATTACK, card_rarity::RARE,     card_class::IRONCLAD,10, 3, "Deal 10. Kill: +3 max HP."},
+{41, "Reaper",      2, card_type::ATTACK, card_rarity::RARE,     card_class::IRONCLAD, 4, 0, "Deal 4 to ALL. Heal dealt."},
+{42, "Offering",    0, card_type::SKILL,  card_rarity::RARE,     card_class::IRONCLAD, 6, 3, "Lose 6 HP. +2 NRG. Draw 3."},
+{43, "Impervious",  2, card_type::SKILL,  card_rarity::RARE,     card_class::IRONCLAD,30, 0, "Gain 30 Block. Exhaust."},
+{44, "Demon Form",  3, card_type::POWER,  card_rarity::RARE,     card_class::IRONCLAD, 2, 0, "Each turn: +2 Strength."},

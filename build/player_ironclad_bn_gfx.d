@@ -1,0 +1,1 @@
+player_ironclad_bn_gfx.o: player_ironclad_bn_gfx.s
